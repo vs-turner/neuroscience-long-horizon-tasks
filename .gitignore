@@ -1,0 +1,12 @@
+# Raw Willmore et al. downloads (4.4 GB) and extracted per-session arrays (659 MB).
+# Public on figshare; regenerate with tasks/extract_defeat.py (see README).
+tasks/source_willmore/
+tasks/sessions/
+
+# OS / Python clutter
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local tool settings
+.claude/

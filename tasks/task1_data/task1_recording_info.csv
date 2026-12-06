@@ -1,0 +1,17 @@
+mouse_id,group,defeat_day,n_bouts,indicator,raw_sampling_rate_hz,output_rate_hz,NAc_AP,NAc_ML,NAc_DV,NAc_region
+M01,Compound-1,4,29,GCaMP6f (DA axons),1017,20,1.3,-1.21,-5.57,core
+M02,vehicle,4,23,GCaMP6f (DA axons),1017,20,1.0,0.83,-5.8,core
+M03,vehicle,4,29,GCaMP6f (DA axons),1017,20,0.9,-0.9,-5.87,shell
+M04,vehicle,4,29,GCaMP6f (DA axons),1017,20,1.1,-0.83,-5.85,shell
+M05,vehicle,4,28,GCaMP6f (DA axons),1017,20,0.9,-0.9,-5.89,shell
+M06,Compound-1,4,37,GCaMP6f (DA axons),1017,20,0.9,-1.01,-5.84,core
+M07,vehicle,4,27,GCaMP6f (DA axons),1017,20,1.2,1.02,-5.68,core
+M08,vehicle,4,44,GCaMP6f (DA axons),1017,20,1.4,1.18,-4.67,core
+M09,vehicle,4,42,GCaMP6f (DA axons),1017,20,1.1,-1.0,-5.9,core
+M10,vehicle,4,39,GCaMP6f (DA axons),1017,20,1.1,-0.96,-5.89,core
+M11,Compound-1,4,22,GCaMP6f (DA axons),1017,20,0.9,0.97,-5.44,core
+M12,Compound-1,4,40,GCaMP6f (DA axons),1017,20,1.4,-1.12,-4.91,core
+M13,Compound-1,4,34,GCaMP6f (DA axons),1017,20,0.4,-1.08,-5.97,core
+M14,Compound-1,4,27,GCaMP6f (DA axons),1017,20,1.4,0.99,-6.12,shell
+M15,Compound-1,4,23,GCaMP6f (DA axons),1017,20,1.1,-0.89,-5.66,core
+M16,Compound-1,4,26,GCaMP6f (DA axons),1017,20,1.2,1.01,-5.77,core
